@@ -1,0 +1,18 @@
+
+<idea-plugin>
+    <id>com.plugin.javahelp</id>
+    <name>Converter</name>
+    <vendor>MMI</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+    </extensions>
+
+
+    <actions>
+        <action id="JavaDocSearchAction" class="com.plugin.javahelp.JavaDocSearchAction" text="JavaDocSearchAction" description="Convert selected text to lower case">
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl BACK_SLASH" second-keystroke="ctrl T"/>
+        </action>
+    </actions>
+</idea-plugin>
